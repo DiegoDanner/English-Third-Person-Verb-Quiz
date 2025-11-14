@@ -1,0 +1,5 @@
+{
+  "name": "English Third Person Verb Quiz",
+  "description": "A quiz to practice the rules for conjugating English verbs in the third person singular present tense. Based on common grammar rules, users are prompted to provide the correct verb form and receive immediate feedback.",
+  "requestFramePermissions": []
+}
